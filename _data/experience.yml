@@ -1,56 +1,53 @@
-# Senior Backend Engineer
+# Experience (most recent first)
 - company: GFT Technologies
   position: Senior Backend Engineer
   duration: 2025/01 &mdash; Now
   summary: '
-  Software engineering focused on building high-performance RESTful APIs for the financial sector. Engineered and implemented robust backend solutions for dispute and chargeback management systems, ensuring high availability and data consistency. Developed scalable architectures using Java 17, Spring Boot and Spring Data JPA, integrated with MongoDB for optimized data storage. Collaborated within agile frameworks (Scrum/Kanban) in cross-functional teams to deliver secure, efficient and compliance-driven financial applications.
+  Building high-performance RESTful APIs for the financial sector. Engineered robust backend solutions for dispute and chargeback management systems, ensuring high availability and data consistency. Developed scalable architectures with Java 17, Spring Boot and Spring Data JPA, integrated with MongoDB. Worked in agile teams (Scrum/Kanban) delivering secure, compliance-driven financial applications.
   <br \>
   <br \>
   ● RESTful APIs ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
   '
 
-# Senior Java Developer
 - company: Atos
   position: Senior Backend Engineer
   duration: 2021/12 &mdash; 2025/01
   summary: '
-  Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions utilizing Hexagonal Architecture and MVC patterns to ensure code maintainability and system decoupling. Developed asynchronous, event-driven services using Apache Kafka for telemetry processing and large-scale transaction handling. I used Java with Spring Boot and Oracle Database, Jenkins to automate the onboarding process, SonarQube for quality analysis, JUnit for unit testing and Git for versioning.
+  Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions using Hexagonal Architecture and MVC. Developed asynchronous, event-driven services with Apache Kafka for telemetry processing and large-scale transaction handling. Executed complex API integrations with digital financial platforms under strict security and performance standards, and supported CI/CD automation with Jenkins in AWS environments.
   <br \>
   <br \>
-  ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● Sonarqube ● JUnit 5 ● Git
+  ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
   '
 
-# Full Stack Developer
 - company: Spread Tecnologia
   position: Full Stack Developer
-  duration: 2021/06 &mdash; 2021/11
+  duration: 2021/06 &mdash; 2021/12
   summary: '
-  I used Java, TypeScript and Angular to build web systems and developed queries against Microsoft SQL Server databases. Managed dependencies with Maven, deployed to WildFly servers and integrated applications with Jenkins. I teamed up with Git for versioning.
+  Worked on bidding and contract management solutions for the banking sector, delivering full-stack features: APIs and frontend applications for internal system integrations, and responsive web applications built with Angular and TypeScript on top of Spring Boot services.
   <br \>
   <br \>
-  ● Microservices ● Java 8 ● Jenkins ● SQL Server ● TypeScript ● Maven ● WildFly ● Angular
+  ● Java 11 ● Spring Boot ● Angular 6+ ● TypeScript ● Oracle ● Jenkins ● Maven ● Git
   '
 
-# Full Stack Developer
 - company: GMF Saneamento
   position: Full Stack Developer
   duration: 2020/08 &mdash; 2021/06
   summary: '
-  I used the Java language and its specifications like Hibernate and JAX-RS to develop web systems, Oracle databases to create SQL queries, TypeScript and Angular to create web resources. Managed application dependencies with Maven and deployment on WildFly servers. I used Git to version and collaborate on team projects.
+  Developed and maintained RESTful APIs for water management and distribution systems, with integrations between web and mobile platforms for field operations. Built backend services with Java 8 (Jakarta EE) and frontend features with Angular.
   <br \>
   <br \>
-  ● Java 8 ● Hibernate ● Oracle ● TypeScript ● JAX-RS ● Maven ● WildFly ● Angular ● Git
+  ● Java 8 ● Jakarta EE ● Angular 2+ ● TypeScript ● Oracle ● Maven ● Jenkins ● Git
   '
 
-# Backend Developer
-- company: Quality Software
+- company: Quality S.A.
   position: Backend Developer
   duration: 2018/09 &mdash; 2020/08
   summary: '
-  I used the Struts 2 framework to develop web applications in Java and managed Oracle databases. I collaborated on internal projects using SVN and managed dependencies with Maven. To expose web services, I used the JAX-WS specification and deployed applications on WildFly servers. I also used the JPA API to facilitate data access.
+  Implemented SOAP and REST services with Struts2 and JAX-WS, improving interoperability between legacy systems and new internal applications. Helped optimize critical Oracle database routines and deployed with Docker containers running on WildFly. Supported automated pipelines with Jenkins and SVN.
   <br \>
   <br \>
-  ● Java 7 ● Hibernate ● Oracle ● Struts ● SVN ● Maven ● JAX-WS ● WildFly ● JPA'
+  ● Java 7 ● Struts2 ● JAX-WS ● Oracle ● WildFly ● Docker ● Jenkins ● SVN
+  '
 
 # Junior Developer
 - company: Blumar Turismo
