@@ -11,13 +11,13 @@
 
 # Senior Java Developer
 - company: Atos
-  position: Senior Software Engineer
-  duration: 2021/12 &mdash; Now
+  position: Senior Backend Engineer
+  duration: 2021/12 &mdash; 2025/01
   summary: '
-  I use Java in conjunction with the SpringBoot framework to develop web systems and use Oracle Database as a database. I use Kafka for event processing and Jenkins to automate the onboarding process. I use Sonarqube for quality analysis, JUnit for unit testing and Git for versioning.
+  Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions utilizing Hexagonal Architecture and MVC patterns to ensure code maintainability and system decoupling. Developed asynchronous, event-driven services using Apache Kafka for telemetry processing and large-scale transaction handling. I used Java with Spring Boot and Oracle Database, Jenkins to automate the onboarding process, SonarQube for quality analysis, JUnit for unit testing and Git for versioning.
   <br \>
   <br \>
-  ● Microservices ● Java 17 ● Oracle ● Spring Boot ● Jenkins ● Sonarqube ● JUnit 5 ● Git
+  ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● Sonarqube ● JUnit 5 ● Git
   '
 
 # Full Stack Developer
