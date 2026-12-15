@@ -1,11 +1,17 @@
-# Languages
 - skill: Languages
-  description: Java 8+, TypeScript.
+  description: Java 8+, Kotlin, TypeScript.
 
-# Frameworks
 - skill: Frameworks
-  description: Angular 6+, Spring Boot.
+  description: Spring Boot, Spring Data JPA, Angular 6+.
 
-# Databases
+- skill: Architecture
+  description: RESTful APIs, Microservices, Modular Monolith, Hexagonal Architecture, Event-driven (Kafka).
+
 - skill: Databases
-  description: Oracle, MySQL.
+  description: Oracle, PostgreSQL, SQL Server, MySQL, MongoDB.
+
+- skill: DevOps &amp; Quality
+  description: Jenkins, GitLab CI, Docker, AWS, SonarQube, JUnit.
+
+- skill: Certifications
+  description: Microsoft Certified&#58; Azure Fundamentals.
