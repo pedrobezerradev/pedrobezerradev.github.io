@@ -7,7 +7,7 @@
     Building high-performance RESTful APIs for the financial sector. Engineered robust backend solutions for dispute and chargeback management systems, ensuring high availability and data consistency. Developed scalable architectures with Java 17, Spring Boot and Spring Data JPA, integrated with MongoDB. Worked in agile teams (Scrum/Kanban) delivering secure, compliance-driven financial applications.
   clients: Sicredi, Bradesco, FGC, RTM
   stack: >-
-    ● RESTful APIs ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
+    ● Java 17 ● MongoDB ● Spring Boot ● Spring Data JPA ● RESTful APIs ● Scrum ● Kanban
 
 - company: Atos
   position: Senior Backend Engineer
@@ -16,7 +16,7 @@
     Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions using Hexagonal Architecture and MVC. Developed asynchronous, event-driven services with Apache Kafka for telemetry processing and large-scale transaction handling. Executed complex API integrations with digital financial platforms under strict security and performance standards, and supported CI/CD automation with Jenkins in AWS environments.
   clients: Cartão Elo, Volkswagen
   stack: >-
-    ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
+    ● Java 17 ● Oracle ● Spring Boot ● Microservices ● Hexagonal Architecture ● Apache Kafka ● AWS ● Jenkins ● SonarQube ● JUnit 5 ● Git
 
 - company: Spread Tecnologia
   position: Full Stack Developer
@@ -25,7 +25,7 @@
     Worked on bidding and contract management solutions for the banking sector, delivering full-stack features: APIs and frontend applications for internal system integrations, and responsive web applications built with Angular and TypeScript on top of Spring Boot services.
   clients: Caixa Econômica Federal
   stack: >-
-    ● Java 11 ● Spring Boot ● Angular 6+ ● TypeScript ● Oracle ● Jenkins ● Maven ● Git
+    ● Java 11 ● Oracle ● TypeScript ● Spring Boot ● Angular 6+ ● Maven ● Jenkins ● Git
 
 - company: GMF Saneamento
   position: Full Stack Developer
@@ -33,7 +33,7 @@
   summary: >-
     Developed and maintained RESTful APIs for water management and distribution systems, with integrations between web and mobile platforms for field operations. Built backend services with Java 8 (Jakarta EE) and frontend features with Angular.
   stack: >-
-    ● Java 8 ● Jakarta EE ● Angular 2+ ● TypeScript ● Oracle ● Maven ● Jenkins ● Git
+    ● Java 8 ● Oracle ● TypeScript ● Jakarta EE ● Angular 2+ ● Maven ● Jenkins ● Git
 
 - company: Quality S.A.
   position: Backend Developer
@@ -41,7 +41,7 @@
   summary: >-
     Implemented SOAP and REST services with Struts2 and JAX-WS, improving interoperability between legacy systems and new internal applications. Helped optimize critical Oracle database routines and deployed with Docker containers running on WildFly. Supported automated pipelines with Jenkins and SVN.
   stack: >-
-    ● Java 7 ● Struts2 ● JAX-WS ● Oracle ● WildFly ● Docker ● Jenkins ● SVN
+    ● Java 7 ● Oracle ● Struts2 ● JAX-WS ● WildFly ● Docker ● Jenkins ● SVN
 
 - company: Blumar Turismo
   position: Junior Developer
@@ -49,4 +49,4 @@
   summary: >-
     I developed web systems using Java, VRaptor framework and interactive resources using the jQuery library. Managed PostgreSQL databases by creating SQL queries and deploying applications on Apache Tomcat servers. I also collaborated on team projects using SVN and utilized the JPA API for easy data access.
   stack: >-
-    ● Java 7 ● JavaScript ● PostgreSQL ● JQuery ● Hibernate ● VRaptor ● SVN ● JPA ● Tomcat
+    ● Java 7 ● PostgreSQL ● JavaScript ● Hibernate ● JPA ● VRaptor ● jQuery ● Tomcat ● SVN

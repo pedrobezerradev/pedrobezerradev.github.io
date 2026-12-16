@@ -16,17 +16,20 @@
       <header class="page-header">
         <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/{% else %}/{% endif %}">&larr; {{ m.back }}</a>
         <h1 class="header-name section-name">{{ m.heading }}</h1>
-        <p class="section-subtitle">{{ magic.format }} &middot; {{ magic.deck }}</p>
-        <div class="executive-summary magic-intro">
+        <div class="title-bar">
+          <h2 class="header-title">{{ magic.format }} &middot; {{ magic.deck }}</h2>
+          {% if magic.profiles and magic.profiles.size > 0 %}
+          <ul class="icon-links no-print" aria-label="{{ m.profiles_label }}">
+            {% for pr in magic.profiles %}
+            {% assign icon_file = 'icons/icon-' | append: pr.icon | append: '.html' %}
+            <li class="icon-link-item"><a href="{{ pr.url | escape }}" class="icon-link" rel="noopener" aria-label="{{ pr.name }}" title="{{ pr.name }} ({{ pr.nick }})">{% include {{ icon_file }} %}</a></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+        <div class="executive-summary">
           {{ m.intro }}
         </div>
-        {% if magic.profiles and magic.profiles.size > 0 %}
-        <ul class="profile-links" aria-label="{{ m.profiles_label }}">
-          {% for pr in magic.profiles %}
-          <li><a href="{{ pr.url | escape }}" rel="noopener">{{ pr.name }}<span class="nick">{{ pr.nick }}</span></a></li>
-          {% endfor %}
-        </ul>
-        {% endif %}
       </header>
 
       {% if magic.decklist_url and magic.decklist_url != '' %}

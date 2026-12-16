@@ -2,12 +2,15 @@
 format: Pre-modern
 deck: Êxtasis
 
-# Player profiles shown under the intro.
+# Player profiles shown as icon links at the right of the title bar.
+# `icon` is the name of a file in _includes/icons/ (icon-<name>.html).
 profiles:
   - name: LigaMagic
+    icon: ligamagic
     nick: NullPointerException
     url: "https://www.ligamagic.com.br/?view=user&nick=NullPointerException"
   - name: Moxfield
+    icon: moxfield
     nick: stacktrace
     url: "https://moxfield.com/users/stacktrace"
 
