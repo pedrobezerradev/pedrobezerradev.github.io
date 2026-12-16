@@ -45,7 +45,7 @@
   <meta property="og:locale:alternate" content="{{ site.data.i18n[other].locale }}">
   <meta name="twitter:card" content="summary">
 
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/main.css?v={{ site.time | date: '%s' }}">
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
   <link rel="alternate" hreflang="en" href="{{ site.url }}{{ url_en }}">
   <link rel="alternate" hreflang="pt" href="{{ site.url }}{{ url_pt }}">
