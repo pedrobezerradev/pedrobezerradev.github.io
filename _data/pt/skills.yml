@@ -1,0 +1,17 @@
+- skill: Linguagens
+  description: Java 8+, Kotlin, TypeScript.
+
+- skill: Frameworks
+  description: Spring Boot, Spring Data JPA, Angular 6+.
+
+- skill: Arquitetura
+  description: RESTful APIs, Microsserviços, Monolito Modular, Arquitetura Hexagonal, Orientada a eventos (Kafka).
+
+- skill: Bancos de dados
+  description: Oracle, PostgreSQL, SQL Server, MySQL, MongoDB.
+
+- skill: DevOps &amp; Qualidade
+  description: Jenkins, GitLab CI, Docker, AWS, SonarQube, JUnit.
+
+- skill: Certificações
+  description: Microsoft Certified&#58; Azure Fundamentals.

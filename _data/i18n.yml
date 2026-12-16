@@ -1,0 +1,31 @@
+# Textos da interface, por idioma. A página escolhe o idioma via `lang` no front matter.
+en:
+  locale: en_US
+  title: "Pedro Bezerra — Senior Backend Engineer"
+  description: "Senior Backend Engineer with 10+ years of experience in Java, Kotlin, Spring Boot, microservices and Kafka. Resume and contact."
+  job_title: "Senior Backend Engineer"
+  intro: "<p>Senior Backend Engineer with 10+ years building enterprise systems in Java and Kotlin, currently working on financial-sector APIs for dispute and chargeback management. I design Spring Boot microservices and event-driven solutions with Kafka, and have worked on legacy modernization across finance, automotive, insurance and sanitation.</p>"
+  avatar_alt: "Photo of Pedro Bezerra"
+  contact: "Contact me"
+  experience: "Experience"
+  education: "Education"
+  skills: "Skills"
+  social_links: "Social Links"
+  footer: 'Template: <a href="https://github.com/jglovier/resume-template">resume-template</a> by jglovier.'
+  nav_label: "Language and theme"
+  toggle_theme: "Switch between light and dark theme"
+pt:
+  locale: pt_BR
+  title: "Pedro Bezerra — Engenheiro Backend Sênior"
+  description: "Engenheiro Backend Sênior com mais de 10 anos de experiência em Java, Kotlin, Spring Boot, microsserviços e Kafka. Currículo e contato."
+  job_title: "Engenheiro Backend Sênior"
+  intro: "<p>Engenheiro Backend Sênior com mais de 10 anos construindo sistemas corporativos em Java e Kotlin, atualmente trabalhando em APIs para o setor financeiro, voltadas à gestão de disputas e chargebacks. Projeto microsserviços com Spring Boot e soluções orientadas a eventos com Kafka, e atuei em modernização de sistemas legados nos setores financeiro, automotivo, de seguros e de saneamento.</p>"
+  avatar_alt: "Foto de Pedro Bezerra"
+  contact: "Entre em contato"
+  experience: "Experiência"
+  education: "Formação"
+  skills: "Habilidades"
+  social_links: "Links"
+  footer: 'Modelo: <a href="https://github.com/jglovier/resume-template">resume-template</a>, por jglovier.'
+  nav_label: "Idioma e tema"
+  toggle_theme: "Alternar entre tema claro e escuro"
