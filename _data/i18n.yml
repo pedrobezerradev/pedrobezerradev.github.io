@@ -17,8 +17,8 @@ en:
   nav_label: "Language and theme"
   toggle_theme: "Switch between light and dark theme"
   home:
-    slogan: "Code · Finance"
-    preamble: "Hi! I'm Pedro Bezerra, a Senior Backend Engineer from Rio de Janeiro, Brazil, with 10+ years of experience building enterprise systems in Java and Kotlin for the financial industry."
+    slogan: "Code · Finance · Magic"
+    preamble: "Hi! I'm Pedro Bezerra, a Senior Backend Engineer from Rio de Janeiro, Brazil, working in the financial industry."
     currently_label: "Currently"
     currently: "I'm a Senior Backend Engineer at GFT Technologies, working on financial-sector projects for clients such as Bradesco and FGC."
     previously_label: "Previously"
@@ -60,8 +60,8 @@ pt:
   nav_label: "Idioma e tema"
   toggle_theme: "Alternar entre tema claro e escuro"
   home:
-    slogan: "Código · Finanças"
-    preamble: "Oi! Eu sou o Pedro Bezerra, Engenheiro Backend Sênior do Rio de Janeiro, com mais de 10 anos de experiência construindo sistemas corporativos em Java e Kotlin para o setor financeiro."
+    slogan: "Código · Finanças · Magic"
+    preamble: "Oi! Eu sou o Pedro Bezerra, Engenheiro Backend Sênior do Rio de Janeiro, trabalho no setor financeiro."
     currently_label: "Atualmente"
     currently: "sou Engenheiro Backend Sênior na GFT Technologies, em projetos do setor financeiro para clientes como Bradesco e FGC."
     previously_label: "Antes"
