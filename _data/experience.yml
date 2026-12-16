@@ -4,8 +4,8 @@
   duration: 2025/01 &mdash; Now
   summary: '
   Building high-performance RESTful APIs for the financial sector. Engineered robust backend solutions for dispute and chargeback management systems, ensuring high availability and data consistency. Developed scalable architectures with Java 17, Spring Boot and Spring Data JPA, integrated with MongoDB. Worked in agile teams (Scrum/Kanban) delivering secure, compliance-driven financial applications.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● RESTful APIs ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
   '
 
@@ -14,8 +14,8 @@
   duration: 2021/12 &mdash; 2025/01
   summary: '
   Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions using Hexagonal Architecture and MVC. Developed asynchronous, event-driven services with Apache Kafka for telemetry processing and large-scale transaction handling. Executed complex API integrations with digital financial platforms under strict security and performance standards, and supported CI/CD automation with Jenkins in AWS environments.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
   '
 
@@ -24,8 +24,8 @@
   duration: 2021/06 &mdash; 2021/12
   summary: '
   Worked on bidding and contract management solutions for the banking sector, delivering full-stack features: APIs and frontend applications for internal system integrations, and responsive web applications built with Angular and TypeScript on top of Spring Boot services.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● Java 11 ● Spring Boot ● Angular 6+ ● TypeScript ● Oracle ● Jenkins ● Maven ● Git
   '
 
@@ -34,8 +34,8 @@
   duration: 2020/08 &mdash; 2021/06
   summary: '
   Developed and maintained RESTful APIs for water management and distribution systems, with integrations between web and mobile platforms for field operations. Built backend services with Java 8 (Jakarta EE) and frontend features with Angular.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● Java 8 ● Jakarta EE ● Angular 2+ ● TypeScript ● Oracle ● Maven ● Jenkins ● Git
   '
 
@@ -44,8 +44,8 @@
   duration: 2018/09 &mdash; 2020/08
   summary: '
   Implemented SOAP and REST services with Struts2 and JAX-WS, improving interoperability between legacy systems and new internal applications. Helped optimize critical Oracle database routines and deployed with Docker containers running on WildFly. Supported automated pipelines with Jenkins and SVN.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● Java 7 ● Struts2 ● JAX-WS ● Oracle ● WildFly ● Docker ● Jenkins ● SVN
   '
 
@@ -55,6 +55,6 @@
   duration:  2014/07 &mdash; 2018/09
   summary: '
   I developed web systems using Java, VRaptor framework and interactive resources using the jQuery library. Managed PostgreSQL databases by creating SQL queries and deploying applications on Apache Tomcat servers. I also collaborated on team projects using SVN and utilized the JPA API for easy data access.
-  <br \>
-  <br \>
+  <br>
+  <br>
   ● Java 7 ● JavaScript ● PostgreSQL ● JQuery ● Hibernate ● VRaptor ● SVN ● JPA ● Tomcat'
