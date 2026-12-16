@@ -7,7 +7,7 @@
     Desenvolvimento de APIs RESTful de alta performance para o setor financeiro. Construí soluções backend robustas para sistemas de gestão de disputas e chargebacks, garantindo alta disponibilidade e consistência de dados. Desenvolvi arquiteturas escaláveis com Java 17, Spring Boot e Spring Data JPA, integradas ao MongoDB. Atuei em times ágeis (Scrum/Kanban) entregando aplicações financeiras seguras e orientadas a compliance.
   clients: Sicredi, Bradesco, FGC, RTM
   stack: >-
-    ● APIs RESTful ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
+    ● Java 17 ● MongoDB ● Spring Boot ● Spring Data JPA ● APIs RESTful ● Scrum ● Kanban
 
 - company: Atos
   position: Engenheiro Backend Sênior
@@ -16,7 +16,7 @@
     Projetei e mantive microsserviços críticos e de grande escala para transações financeiras, priorizando alta disponibilidade e escalabilidade. Estruturei soluções com Arquitetura Hexagonal e MVC. Desenvolvi serviços assíncronos orientados a eventos com Apache Kafka para processamento de telemetria e tratamento de grande volume de transações. Realizei integrações complexas de API com plataformas financeiras digitais, sob rigorosos padrões de segurança e desempenho, e apoiei a automação de CI/CD com Jenkins em ambientes AWS.
   clients: Cartão Elo, Volkswagen
   stack: >-
-    ● Microsserviços ● Java 17 ● Spring Boot ● Apache Kafka ● Arquitetura Hexagonal ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
+    ● Java 17 ● Oracle ● Spring Boot ● Microsserviços ● Arquitetura Hexagonal ● Apache Kafka ● AWS ● Jenkins ● SonarQube ● JUnit 5 ● Git
 
 - company: Spread Tecnologia
   position: Desenvolvedor Full Stack
@@ -25,7 +25,7 @@
     Atuei em soluções de licitações e gestão de contratos para o setor bancário, entregando funcionalidades full stack: APIs e aplicações frontend para integração entre sistemas internos, e aplicações web responsivas com Angular e TypeScript sobre serviços Spring Boot.
   clients: Caixa Econômica Federal
   stack: >-
-    ● Java 11 ● Spring Boot ● Angular 6+ ● TypeScript ● Oracle ● Jenkins ● Maven ● Git
+    ● Java 11 ● Oracle ● TypeScript ● Spring Boot ● Angular 6+ ● Maven ● Jenkins ● Git
 
 - company: GMF Saneamento
   position: Desenvolvedor Full Stack
@@ -33,7 +33,7 @@
   summary: >-
     Desenvolvi e mantive APIs RESTful para sistemas de gestão e distribuição de água, com integrações entre plataformas web e mobile para operações de campo. Construí serviços backend com Java 8 (Jakarta EE) e funcionalidades de frontend com Angular.
   stack: >-
-    ● Java 8 ● Jakarta EE ● Angular 2+ ● TypeScript ● Oracle ● Maven ● Jenkins ● Git
+    ● Java 8 ● Oracle ● TypeScript ● Jakarta EE ● Angular 2+ ● Maven ● Jenkins ● Git
 
 - company: Quality S.A.
   position: Desenvolvedor Backend
@@ -41,7 +41,7 @@
   summary: >-
     Implementei serviços SOAP e REST com Struts2 e JAX-WS, melhorando a interoperabilidade entre sistemas legados e novas aplicações internas. Ajudei a otimizar rotinas críticas de banco de dados Oracle e fiz deploys com containers Docker rodando em WildFly. Apoiei pipelines automatizados com Jenkins e SVN.
   stack: >-
-    ● Java 7 ● Struts2 ● JAX-WS ● Oracle ● WildFly ● Docker ● Jenkins ● SVN
+    ● Java 7 ● Oracle ● Struts2 ● JAX-WS ● WildFly ● Docker ● Jenkins ● SVN
 
 - company: Blumar Turismo
   position: Desenvolvedor Júnior
@@ -49,4 +49,4 @@
   summary: >-
     Desenvolvi sistemas web com Java, o framework VRaptor e recursos interativos com a biblioteca jQuery. Gerenciei bancos de dados PostgreSQL, criando consultas SQL, e fiz deploy de aplicações em servidores Apache Tomcat. Também colaborei em projetos de equipe usando SVN e utilizei a API JPA para facilitar o acesso a dados.
   stack: >-
-    ● Java 7 ● JavaScript ● PostgreSQL ● JQuery ● Hibernate ● VRaptor ● SVN ● JPA ● Tomcat
+    ● Java 7 ● PostgreSQL ● JavaScript ● Hibernate ● JPA ● VRaptor ● jQuery ● Tomcat ● SVN
