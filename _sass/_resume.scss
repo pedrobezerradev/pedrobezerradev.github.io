@@ -70,6 +70,12 @@
   }
 
   .executive-summary {
+    // Justified block; hyphenation (uses the page's lang) avoids wide gaps on narrow screens
+    text-align: justify;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphens: auto;
+
     @include media_larger_than_mobile { font-size: 1.125rem; }
   }
 }
