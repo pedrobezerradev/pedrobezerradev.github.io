@@ -2,11 +2,12 @@
 en:
   locale: en_US
   title: "Pedro Bezerra — Senior Backend Engineer"
-  description: "Senior Backend Engineer with 10+ years of experience in Java, Kotlin, Spring Boot, microservices and Kafka. Resume and contact."
+  description: "Senior Backend Engineer focused on the financial industry, with 10+ years of experience in Java, Kotlin, Spring Boot, microservices and Kafka. Resume and contact."
   job_title: "Senior Backend Engineer"
-  intro: "<p>Senior Backend Engineer with 10+ years building enterprise systems in Java and Kotlin, currently working on financial-sector APIs for dispute and chargeback management. I design Spring Boot microservices and event-driven solutions with Kafka, and have worked on legacy modernization across finance, automotive, insurance and sanitation.</p>"
+  intro: "<p>Senior Backend Engineer with 10+ years building enterprise systems in Java and Kotlin, now focused on the financial industry, with work for clients such as Bradesco, FGC and Elo. I build APIs for dispute and chargeback management and design Spring Boot microservices and event-driven solutions with Kafka.</p>"
   avatar_alt: "Photo of Pedro Bezerra"
   contact: "Contact me"
+  clients: "Clients"
   experience: "Experience"
   education: "Education"
   skills: "Skills"
@@ -17,11 +18,12 @@ en:
 pt:
   locale: pt_BR
   title: "Pedro Bezerra — Engenheiro Backend Sênior"
-  description: "Engenheiro Backend Sênior com mais de 10 anos de experiência em Java, Kotlin, Spring Boot, microsserviços e Kafka. Currículo e contato."
+  description: "Engenheiro Backend Sênior com foco no setor financeiro e mais de 10 anos de experiência em Java, Kotlin, Spring Boot, microsserviços e Kafka. Currículo e contato."
   job_title: "Engenheiro Backend Sênior"
-  intro: "<p>Engenheiro Backend Sênior com mais de 10 anos construindo sistemas corporativos em Java e Kotlin, atualmente trabalhando em APIs para o setor financeiro, voltadas à gestão de disputas e chargebacks. Projeto microsserviços com Spring Boot e soluções orientadas a eventos com Kafka, e atuei em modernização de sistemas legados nos setores financeiro, automotivo, de seguros e de saneamento.</p>"
+  intro: "<p>Engenheiro Backend Sênior com mais de 10 anos construindo sistemas corporativos em Java e Kotlin, hoje com foco no setor financeiro, com atuação em clientes como Bradesco, FGC e Elo. Desenvolvo APIs para gestão de disputas e chargebacks e projeto microsserviços com Spring Boot e soluções orientadas a eventos com Kafka.</p>"
   avatar_alt: "Foto de Pedro Bezerra"
   contact: "Entre em contato"
+  clients: "Clientes"
   experience: "Experiência"
   education: "Formação acadêmica"
   skills: "Habilidades"

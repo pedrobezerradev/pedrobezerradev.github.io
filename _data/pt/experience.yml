@@ -5,6 +5,7 @@
   duration: 2025/01 &mdash; Atual
   summary: >-
     Desenvolvimento de APIs RESTful de alta performance para o setor financeiro. Construí soluções backend robustas para sistemas de gestão de disputas e chargebacks, garantindo alta disponibilidade e consistência de dados. Desenvolvi arquiteturas escaláveis com Java 17, Spring Boot e Spring Data JPA, integradas ao MongoDB. Atuei em times ágeis (Scrum/Kanban) entregando aplicações financeiras seguras e orientadas a compliance.
+  clients: Sicredi, Bradesco, FGC, RTM
   stack: >-
     ● APIs RESTful ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
 
@@ -13,6 +14,7 @@
   duration: 2021/12 &mdash; 2025/01
   summary: >-
     Projetei e mantive microsserviços críticos e de grande escala para transações financeiras, priorizando alta disponibilidade e escalabilidade. Estruturei soluções com Arquitetura Hexagonal e MVC. Desenvolvi serviços assíncronos orientados a eventos com Apache Kafka para processamento de telemetria e tratamento de grande volume de transações. Realizei integrações complexas de API com plataformas financeiras digitais, sob rigorosos padrões de segurança e desempenho, e apoiei a automação de CI/CD com Jenkins em ambientes AWS.
+  clients: Cartão Elo
   stack: >-
     ● Microsserviços ● Java 17 ● Spring Boot ● Apache Kafka ● Arquitetura Hexagonal ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
 
