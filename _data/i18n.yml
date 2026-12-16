@@ -15,6 +15,19 @@ en:
   footer: 'Template: <a href="https://github.com/jglovier/resume-template">resume-template</a> by jglovier.'
   nav_label: "Language and theme"
   toggle_theme: "Switch between light and dark theme"
+  magic:
+    title: "Magic: The Gathering — Pedro Bezerra"
+    description: "Pre-modern tournament results and reports with Êxtasis, by Pedro Bezerra."
+    heading: "Magic: The Gathering"
+    back: "Resume"
+    nav: "Magic"
+    intro: "<p>I play Pre-modern, focused on control. This page collects my results and tournament reports with Êxtasis.</p>"
+    decklist: "Current list"
+    decklist_cta: "View decklist"
+    results: "Results"
+    no_results: "No results yet."
+    read_report: "Read the report"
+    date_format: "%b %d, %Y"
 pt:
   locale: pt_BR
   title: "Pedro Bezerra — Engenheiro Backend Sênior"
@@ -31,3 +44,16 @@ pt:
   footer: 'Modelo: <a href="https://github.com/jglovier/resume-template">resume-template</a>, por jglovier.'
   nav_label: "Idioma e tema"
   toggle_theme: "Alternar entre tema claro e escuro"
+  magic:
+    title: "Magic: The Gathering — Pedro Bezerra"
+    description: "Resultados e relatórios de torneios de Pre-modern com Êxtasis, por Pedro Bezerra."
+    heading: "Magic: The Gathering"
+    back: "Currículo"
+    nav: "Magic"
+    intro: "<p>Jogo Pre-modern, com foco em controle. Esta página reúne meus resultados e relatórios de torneios com Êxtasis.</p>"
+    decklist: "Lista atual"
+    decklist_cta: "Ver decklist"
+    results: "Resultados"
+    no_results: "Ainda sem resultados."
+    read_report: "Ler o relatório"
+    date_format: "%d/%m/%Y"

@@ -25,6 +25,10 @@ resume_contact_address:         "Rio de Janeiro, RJ - Brazil"
 resume_header_contact_info:     "Rio de Janeiro, RJ - Brazil • pedrobezerradev@gmail.com"
 display_header_contact_info:    "false"
 
+# The Magic section (/magic/, /pt/magic/) exists but stays hidden: no link on the
+# resume and "noindex". Set to true to link it from the toolbar and let Google index it.
+magic_published:                false
+
 # Decide which sections to use
 # comment out to hide
 resume_section_experience:      true

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+{% assign lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[lang] %}
+{% assign m = t.magic %}
+{% assign magic = site.data.magic %}
+<html lang="{{ lang }}">
+
+  {% include head.html %}
+
+  <body class="theme-{% if site.resume_theme %}{{ site.resume_theme }}{% endif %}">
+
+    <div class="wrapper">
+
+      {% include toolbar.html %}
+
+      <header class="page-header">
+        <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/{% else %}/{% endif %}">&larr; {{ m.back }}</a>
+        <h1 class="header-name section-name">{{ m.heading }}</h1>
+        <p class="section-subtitle">{{ magic.format }} &middot; {{ magic.deck }}</p>
+        <div class="executive-summary magic-intro">
+          {{ m.intro }}
+        </div>
+      </header>
+
+      {% if magic.decklist_url and magic.decklist_url != '' %}
+      <section class="content-section">
+        <header class="section-header">
+          <h2>{{ m.decklist }}</h2>
+        </header>
+        <div class="resume-item">
+          <h3 class="resume-item-title">{{ magic.deck }}</h3>
+          <p class="resume-item-copy"><a href="{{ magic.decklist_url }}" rel="noopener">{{ m.decklist_cta }}</a></p>
+        </div>
+      </section>
+      {% endif %}
+
+      <section class="content-section">
+        <header class="section-header">
+          <h2>{{ m.results }}</h2>
+        </header>
+
+        {% assign results = magic.results | sort: 'date' | reverse %}
+        {% if results.size > 0 %}
+        {% for r in results %}
+        <div class="resume-item">
+          <h3 class="resume-item-title">{{ r.event }}</h3>
+          <h4 class="resume-item-details"><span class="resume-item-dates">{{ r.date | date: m.date_format }}</span> <span class="resume-item-sep">&bull;</span> {{ r.result }}</h4>
+          {% if r.report_url and r.report_url != '' %}<p class="resume-item-copy"><a href="{{ r.report_url }}" rel="noopener">{{ m.read_report }}</a></p>{% endif %}
+        </div>
+        {% endfor %}
+        {% else %}
+        <p class="resume-item-copy">{{ m.no_results }}</p>
+        {% endif %}
+      </section>
+
+      <footer class="page-footer">
+        <p class="footer-line">{{ t.footer }}</p>
+      </footer>
+
+    </div>
+
+  </body>
+
+</html>

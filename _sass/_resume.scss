@@ -116,6 +116,34 @@
   }
 }
 
+// Magic page header
+
+.back-link {
+  @include sans;
+  display: inline-block;
+  margin-bottom: .5rem;
+  font-size: .875rem;
+  color: var(--muted);
+  text-decoration: none;
+
+  &:hover { color: var(--text); }
+}
+
+.page-header .header-name.section-name {
+  font-size: clamp(1.9rem, 9.5vw, 3rem);
+  letter-spacing: -.1rem;
+}
+
+.section-subtitle {
+  @include sans_light;
+  margin: .75rem 0 0;
+  text-align: center;
+  font-size: 1.375rem;
+  letter-spacing: -.03rem;
+}
+
+.magic-intro { margin-top: 1.5rem; }
+
 // language + theme controls (top right)
 
 .toolbar {
@@ -126,6 +154,16 @@
   gap: .75rem;
   padding-top: 1rem;
   font-size: .8125rem;
+
+  .toolbar-link {
+    margin-right: auto;
+    color: var(--muted);
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-decoration: none;
+
+    &:hover { color: var(--text); }
+  }
 
   .lang-switch {
     display: flex;
