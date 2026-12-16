@@ -20,6 +20,13 @@
         <div class="executive-summary magic-intro">
           {{ m.intro }}
         </div>
+        {% if magic.profiles and magic.profiles.size > 0 %}
+        <ul class="profile-links" aria-label="{{ m.profiles_label }}">
+          {% for pr in magic.profiles %}
+          <li><a href="{{ pr.url | escape }}" rel="noopener">{{ pr.name }}<span class="nick">{{ pr.nick }}</span></a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
       </header>
 
       {% if magic.decklist_url and magic.decklist_url != '' %}

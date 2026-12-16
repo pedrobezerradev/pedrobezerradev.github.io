@@ -14,7 +14,7 @@
   duration: 2021/12 &mdash; 2025/01
   summary: >-
     Engineered and maintained critical, high-scale microservices for financial transactions, prioritizing high availability and scalability. Designed solutions using Hexagonal Architecture and MVC. Developed asynchronous, event-driven services with Apache Kafka for telemetry processing and large-scale transaction handling. Executed complex API integrations with digital financial platforms under strict security and performance standards, and supported CI/CD automation with Jenkins in AWS environments.
-  clients: Cartão Elo
+  clients: Cartão Elo, Volkswagen
   stack: >-
     ● Microservices ● Java 17 ● Spring Boot ● Apache Kafka ● Hexagonal Architecture ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
 

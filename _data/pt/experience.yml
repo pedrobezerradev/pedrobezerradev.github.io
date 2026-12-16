@@ -14,7 +14,7 @@
   duration: 2021/12 &mdash; 2025/01
   summary: >-
     Projetei e mantive microsserviços críticos e de grande escala para transações financeiras, priorizando alta disponibilidade e escalabilidade. Estruturei soluções com Arquitetura Hexagonal e MVC. Desenvolvi serviços assíncronos orientados a eventos com Apache Kafka para processamento de telemetria e tratamento de grande volume de transações. Realizei integrações complexas de API com plataformas financeiras digitais, sob rigorosos padrões de segurança e desempenho, e apoiei a automação de CI/CD com Jenkins em ambientes AWS.
-  clients: Cartão Elo
+  clients: Cartão Elo, Volkswagen
   stack: >-
     ● Microsserviços ● Java 17 ● Spring Boot ● Apache Kafka ● Arquitetura Hexagonal ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
 
