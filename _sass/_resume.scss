@@ -253,6 +253,25 @@
   }
 
   .resume-item-copy { margin: .75rem 0 0; }
+
+  // Job description: justified block (hyphenation uses the page lang)
+  .resume-item-summary {
+    text-align: justify;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphens: auto;
+  }
+
+  // Technology list stays left-aligned
+  .resume-item-stack { text-align: left; }
+
+  // "Position / period" heading: the period never splits across lines, and the
+  // font scales with the screen width so the whole line fits on one line
+  .resume-item-dates { white-space: nowrap; }
+  .resume-item-details:not(.award-title) {
+    // longest heading is ~23.2em wide (Portuguese), so divide by 24 for a margin
+    font-size: clamp(.7rem, calc((100vw - 48px) / 24), 1.125rem);
+  }
 }
 
 // footer styles
