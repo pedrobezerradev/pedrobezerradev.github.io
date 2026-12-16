@@ -116,6 +116,112 @@
   }
 }
 
+// Home (personal card)
+
+.home-header {
+  padding: 2.5rem 0 0;
+  text-align: center;
+}
+
+.wordmark {
+  font-family: "Pirata One", "UnifrakturCook", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(3.4rem, 16vw, 6.5rem);
+  line-height: 1;
+  letter-spacing: .01em;
+  margin: 0;
+  text-shadow: 3px 3px 0 var(--border);
+}
+
+.home-slogan {
+  @include sans_light;
+  margin: 1.1rem 0 0;
+  font-size: .8rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.home-preamble {
+  @include serif;
+  max-width: 34rem;
+  margin: 2.5rem auto 1.75rem;
+  font-size: clamp(1.25rem, 4.8vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.home-about img {
+  display: block;
+  width: 140px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+
+.home-work,
+.home-magic {
+  max-width: 34rem;
+  margin: 2rem auto 0;
+
+  p { margin: 0 0 1rem; }
+  a { color: var(--text); }
+}
+
+.home-cta {
+  margin-top: 1.5rem;
+  text-align: center;
+
+  a {
+    @include sans;
+    display: inline-block;
+    padding: .55rem 1.3rem;
+    border: 1px solid var(--text);
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    @include transition(all .2s ease);
+
+    &:hover {
+      background: var(--button-hover-bg);
+      border-color: var(--button-hover-bg);
+      color: var(--button-hover-text);
+    }
+  }
+}
+
+.home-magic {
+  margin-top: 3rem;
+  text-align: center;
+
+  h2 {
+    margin: 0 0 .5rem;
+    font-size: 1.375rem;
+    font-style: italic;
+    font-weight: 400;
+  }
+}
+
+.home-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 4px solid var(--border);
+  text-align: center;
+
+  .icon-links {
+    float: none;
+    top: 0;
+    margin: 0 0 1.25rem;
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .icon-links .icon-link-item { margin: 0 3px; }
+
+  .footer-line { margin-bottom: 3rem; }
+}
+
 // Magic page header
 
 .back-link {

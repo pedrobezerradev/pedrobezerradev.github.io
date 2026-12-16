@@ -2,6 +2,7 @@
 {% assign t = site.data.i18n[lang] %}
 {% assign other = 'pt' %}{% if lang == 'pt' %}{% assign other = 'en' %}{% endif %}
 {% assign page_title = t.title %}{% assign page_description = t.description %}
+{% if page.layout == 'resume' %}{% assign page_title = t.resume_title %}{% endif %}
 {% if page.layout == 'magic' %}{% assign page_title = t.magic.title %}{% assign page_description = t.magic.description %}{% endif %}
 {% assign url_en = page.url_en | default: '/' %}{% assign url_pt = page.url_pt | default: '/pt/' %}
 <head>
@@ -27,7 +28,7 @@
 
   <!-- Google font typography settings - defined in _config.yml -->
   {% if site.resume_theme == 'default' %}
-  <link href='https://fonts.googleapis.com/css?family=Lora:400,700|Open+Sans:400,300,800,700' rel='stylesheet' type='text/css'>
+  <link href='https://fonts.googleapis.com/css?family=Lora:400,700|Open+Sans:400,300,800,700|Pirata+One&display=swap' rel='stylesheet' type='text/css'>
   {% endif %}
 
   <meta name="description" content="{{ page_description }}">

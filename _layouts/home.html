@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+{% assign lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[lang] %}
+{% assign h = t.home %}
+<html lang="{{ lang }}">
+
+  {% include head.html %}
+
+  <body class="theme-{% if site.resume_theme %}{{ site.resume_theme }}{% endif %}">
+
+    <div class="wrapper" itemscope itemtype="https://schema.org/Person">
+      <meta itemprop="address" content="{{ site.resume_contact_address }}"/>
+
+      {% include toolbar.html %}
+
+      <header class="home-header">
+        <h1 class="wordmark" itemprop="name">{{ site.resume_name }}</h1>
+        <p class="home-slogan">{{ h.slogan }}</p>
+      </header>
+
+      <h2 class="home-preamble" itemprop="description">{{ h.preamble }}</h2>
+
+      <section class="home-about">
+        <img src="/images/avatar.jpeg" alt="{{ t.avatar_alt }}" width="140" height="140" itemprop="image">
+      </section>
+
+      <section class="home-work">
+        <p><strong>{{ h.currently_label }}</strong>, {{ h.currently }}</p>
+        <p><strong>{{ h.previously_label }}</strong>, {{ h.previously }}</p>
+        <p class="home-cta"><a href="{% if lang == 'pt' %}/pt/curriculo/{% else %}/resume/{% endif %}">{{ h.resume_cta }}</a></p>
+      </section>
+
+      <section class="home-magic">
+        <h2>{{ h.magic_title }}</h2>
+        <p>{{ h.magic_text }}{% if site.magic_published %} <a href="{% if lang == 'pt' %}/pt/magic/{% else %}/magic/{% endif %}">{{ h.magic_link }}</a>{% endif %}</p>
+      </section>
+
+      <footer class="home-footer">
+        {% include icon-links.html %}
+        <p class="footer-line">{{ t.footer }}</p>
+      </footer>
+
+    </div>
+
+  </body>
+
+</html>
