@@ -135,13 +135,11 @@
 
 .home-slogan {
   @include sans_light;
-  max-width: 28rem;
-  margin: 1.1rem auto 0;
+  margin: 1.1rem 0 0;
   font-size: .8rem;
   letter-spacing: .22em;
   text-transform: uppercase;
-  text-align: justify;
-  text-align-last: justify;
+  text-align: center;
   color: var(--muted);
 }
 
