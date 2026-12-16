@@ -262,7 +262,8 @@
     hyphens: auto;
   }
 
-  // Technology list stays left-aligned
+  // Client list and technology list stay left-aligned
+  .resume-item-clients,
   .resume-item-stack { text-align: left; }
 
   // "Position / period" heading: the period never splits across lines, and the

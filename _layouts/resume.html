@@ -68,6 +68,7 @@
           <h3 class="resume-item-title" itemprop="name">{{ job.company }}</h3>
           <h4 class="resume-item-details" itemprop="description">{{ job.position }} <span class="resume-item-sep">&bull;</span> <span class="resume-item-dates">{{ job.duration }}</span></h4>
           <p class="resume-item-copy resume-item-summary">{{ job.summary }}</p>
+          {% if job.clients %}<p class="resume-item-copy resume-item-clients"><strong>{{ t.clients }}:</strong> {{ job.clients }}</p>{% endif %}
           <p class="resume-item-copy resume-item-stack">{{ job.stack }}</p>
         </div><!-- end of resume-item -->
         {% endfor %}
