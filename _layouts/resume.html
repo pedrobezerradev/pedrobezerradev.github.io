@@ -6,7 +6,7 @@
   <body class="theme-{% if site.resume_theme %}{{ site.resume_theme }}{% endif %}">
 
     <div class="wrapper" itemscope itemtype="https://schema.org/Person">
-      <meta itemprop="telephone" content="{{ site.resume_contact_telephone }}"/>
+      {% if site.resume_contact_telephone %}<meta itemprop="telephone" content="{{ site.resume_contact_telephone }}"/>{% endif %}
       <meta itemprop="address" content="{{ site.resume_contact_address }}"/>
 
       <header class="page-header">
@@ -232,7 +232,7 @@
       {% endif %}
 
       <footer class="page-footer">
-        <p class="footer-line">Made by <a href="https://twitter.com/jglovier">@jglovier</a>. Fork me on <a href="https://github.com/jglovier/resume-template">GitHub</a>.</p>
+        <p class="footer-line">Template: <a href="https://github.com/jglovier/resume-template">resume-template</a> by jglovier.</p>
       </footer>
 
     </div>
