@@ -17,6 +17,7 @@
       {% include toolbar.html %}
 
       <header class="page-header">
+        <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/{% else %}/{% endif %}">&larr; {{ t.home.back }}</a>
 
         <!-- You can turn off the avatar in _config.yml by setting to false -->
         {% if site.resume_avatar == 'true' %}
