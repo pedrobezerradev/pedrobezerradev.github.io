@@ -2,6 +2,15 @@
 format: Pre-modern
 deck: Êxtasis
 
+# Player profiles shown under the intro.
+profiles:
+  - name: LigaMagic
+    nick: NullPointerException
+    url: "https://www.ligamagic.com.br/?view=user&nick=NullPointerException"
+  - name: Moxfield
+    nick: stacktrace
+    url: "https://moxfield.com/users/stacktrace"
+
 # Link to the current decklist (Moxfield, Archidekt...). Leave empty to hide the block.
 decklist_url: ""
 
