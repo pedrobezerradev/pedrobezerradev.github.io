@@ -1,0 +1,16 @@
+# Magic: The Gathering - data used by /magic/ and /pt/magic/
+format: Pre-modern
+deck: Êxtasis
+
+# Link to the current decklist (Moxfield, Archidekt...). Leave empty to hide the block.
+decklist_url: ""
+
+# One entry per tournament. Reports live on another site; put its link in report_url.
+# Newest first or any order: the page sorts by date.
+#
+# results:
+#   - date: 2027-01-17
+#     event: Name of the tournament
+#     result: "4-1 (Top 8)"
+#     report_url: "https://..."
+results: []
