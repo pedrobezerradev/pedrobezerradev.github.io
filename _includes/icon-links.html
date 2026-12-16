@@ -4,7 +4,7 @@
 
   <!-- GitHub link -->
   {% if site.resume_social_links.resume_github_url %}
-  <li class="icon-link-item"><a href="{{ site.resume_social_links.resume_github_url }}" class="icon-link" itemprop="sameAs">{% include icons/icon-github.html %}</a></li>
+  <li class="icon-link-item"><a href="{{ site.resume_social_links.resume_github_url }}" class="icon-link" itemprop="sameAs" aria-label="GitHub" title="GitHub">{% include icons/icon-github.html %}</a></li>
   {% endif %}
 
   <!-- Twitter link -->
@@ -31,7 +31,12 @@
 
   <!-- LinkedIn link -->
   {% if site.resume_social_links.resume_linkedin_url %}
-  <li class="icon-link-item"><a href="{{ site.resume_social_links.resume_linkedin_url }}" class="icon-link" itemprop="sameAs">{% include icons/icon-linkedin.html %}</a></li>
+  <li class="icon-link-item"><a href="{{ site.resume_social_links.resume_linkedin_url }}" class="icon-link" itemprop="sameAs" aria-label="LinkedIn" title="LinkedIn">{% include icons/icon-linkedin.html %}</a></li>
+  {% endif %}
+
+  <!-- E-mail link -->
+  {% if site.resume_contact_email %}
+  <li class="icon-link-item"><a href="mailto:{{ site.resume_contact_email }}" class="icon-link" itemprop="email" aria-label="{{ t.email_label }}" title="{{ t.email_label }}">{% include icons/icon-email.html %}</a></li>
   {% endif %}
 
   <!-- Instagram link -->
