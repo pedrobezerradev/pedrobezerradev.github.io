@@ -1,0 +1,54 @@
+# Experiência (mais recente primeiro)
+- company: GFT Technologies
+  position: Engenheiro Backend Sênior
+  duration: 2025/01 &mdash; Atual
+  summary: >-
+    Desenvolvimento de APIs RESTful de alta performance para o setor financeiro. Construí soluções backend robustas para sistemas de gestão de disputas e chargebacks, garantindo alta disponibilidade e consistência de dados. Desenvolvi arquiteturas escaláveis com Java 17, Spring Boot e Spring Data JPA, integradas ao MongoDB. Atuei em times ágeis (Scrum/Kanban) entregando aplicações financeiras seguras e aderentes a requisitos de compliance.
+    <br>
+    <br>
+    ● RESTful APIs ● Java 17 ● Spring Boot ● Spring Data JPA ● MongoDB ● Scrum ● Kanban
+
+- company: Atos
+  position: Engenheiro Backend Sênior
+  duration: 2021/12 &mdash; 2025/01
+  summary: >-
+    Projetei e mantive microsserviços críticos e de grande escala para transações financeiras, priorizando alta disponibilidade e escalabilidade. Desenhei soluções com Arquitetura Hexagonal e MVC. Desenvolvi serviços assíncronos orientados a eventos com Apache Kafka para processamento de telemetria e tratamento de transações em larga escala. Realizei integrações complexas de API com plataformas financeiras digitais, sob rígidos padrões de segurança e desempenho, e apoiei a automação de CI/CD com Jenkins em ambientes AWS.
+    <br>
+    <br>
+    ● Microsserviços ● Java 17 ● Spring Boot ● Apache Kafka ● Arquitetura Hexagonal ● Oracle ● Jenkins ● AWS ● SonarQube ● JUnit 5 ● Git
+
+- company: Spread Tecnologia
+  position: Desenvolvedor Full Stack
+  duration: 2021/06 &mdash; 2021/12
+  summary: >-
+    Atuei em soluções de licitações e gestão de contratos para o setor bancário, entregando funcionalidades full stack: APIs e aplicações frontend para integração entre sistemas internos, e aplicações web responsivas com Angular e TypeScript sobre serviços Spring Boot.
+    <br>
+    <br>
+    ● Java 11 ● Spring Boot ● Angular 6+ ● TypeScript ● Oracle ● Jenkins ● Maven ● Git
+
+- company: GMF Saneamento
+  position: Desenvolvedor Full Stack
+  duration: 2020/08 &mdash; 2021/06
+  summary: >-
+    Desenvolvi e mantive APIs RESTful para sistemas de gestão e distribuição de água, com integrações entre plataformas web e mobile para operações de campo. Construí serviços backend com Java 8 (Jakarta EE) e funcionalidades de frontend com Angular.
+    <br>
+    <br>
+    ● Java 8 ● Jakarta EE ● Angular 2+ ● TypeScript ● Oracle ● Maven ● Jenkins ● Git
+
+- company: Quality S.A.
+  position: Desenvolvedor Backend
+  duration: 2018/09 &mdash; 2020/08
+  summary: >-
+    Implementei serviços SOAP e REST com Struts2 e JAX-WS, melhorando a interoperabilidade entre sistemas legados e novas aplicações internas. Ajudei a otimizar rotinas críticas de banco de dados Oracle e fiz deploys com containers Docker rodando em WildFly. Apoiei pipelines automatizados com Jenkins e SVN.
+    <br>
+    <br>
+    ● Java 7 ● Struts2 ● JAX-WS ● Oracle ● WildFly ● Docker ● Jenkins ● SVN
+
+- company: Blumar Turismo
+  position: Desenvolvedor Júnior
+  duration: 2014/07 &mdash; 2018/09
+  summary: >-
+    Desenvolvi sistemas web com Java, o framework VRaptor e recursos interativos com a biblioteca jQuery. Gerenciei bancos de dados PostgreSQL, criando consultas SQL, e fiz deploy de aplicações em servidores Apache Tomcat. Também colaborei em projetos de equipe usando SVN e utilizei a API JPA para facilitar o acesso a dados.
+    <br>
+    <br>
+    ● Java 7 ● JavaScript ● PostgreSQL ● JQuery ● Hibernate ● VRaptor ● SVN ● JPA ● Tomcat

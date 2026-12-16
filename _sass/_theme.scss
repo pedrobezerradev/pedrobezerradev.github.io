@@ -1,0 +1,51 @@
+// Theme (light / dark)
+// ---------------------------------------/
+// Colors are CSS custom properties. The theme is chosen by the data-theme
+// attribute on <html> (set by a small script in head.html from the saved
+// choice or the system preference). Without JavaScript it follows the system.
+
+@mixin theme-light {
+  color-scheme: light;
+  --bg: #fff;
+  --text: #333;
+  --muted: #999;
+  --border: #c7c7c7;
+  --link-hover: #9c9c9c;
+  --icon: #d1cecc;
+  --icon-hover: #333;
+  --button-bg: #efefef;
+  --button-hover-bg: #333;
+  --button-hover-text: #fff;
+  --selection-bg: rgba(51, 51, 51, .8);
+  --selection-text: #fff;
+}
+
+@mixin theme-dark {
+  color-scheme: dark;
+  --bg: #15171c;
+  --text: #e4e4e7;
+  --muted: #8e939d;
+  --border: #3a3e47;
+  --link-hover: #9aa0aa;
+  --icon: #8e939d;
+  --icon-hover: #fff;
+  --button-bg: #23262d;
+  --button-hover-bg: #e4e4e7;
+  --button-hover-text: #15171c;
+  --selection-bg: rgba(228, 228, 231, .85);
+  --selection-text: #15171c;
+}
+
+:root { @include theme-light; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { @include theme-dark; }
+}
+
+:root[data-theme="dark"] { @include theme-dark; }
+
+// Always print in light colors
+@media print {
+  :root,
+  :root[data-theme="dark"] { @include theme-light; }
+}
