@@ -124,13 +124,12 @@
 }
 
 .wordmark {
-  font-family: "Pirata One", "UnifrakturCook", Georgia, serif;
+  @include serif;
   font-weight: 400;
-  font-size: clamp(3.4rem, 16vw, 6.5rem);
-  line-height: 1;
-  letter-spacing: .01em;
+  font-size: clamp(2.6rem, 11vw, 4.25rem);
+  line-height: 1.1;
+  letter-spacing: -.01em;
   margin: 0;
-  text-shadow: 3px 3px 0 var(--border);
 }
 
 .home-slogan {
