@@ -32,10 +32,20 @@
         <p class="home-cta"><a href="{% if lang == 'pt' %}/pt/curriculo/{% else %}/resume/{% endif %}">{{ h.resume_cta }} &rarr;</a></p>
       </section>
 
-      <section class="home-magic">
-        <h2>{{ h.magic_title }}</h2>
-        <p>{{ h.magic_text }}{% if site.magic_published %} <a href="{% if lang == 'pt' %}/pt/magic/{% else %}/magic/{% endif %}">{{ h.magic_link }}</a>{% endif %}</p>
+      {% if site.notes_published %}
+      {% assign home_posts = site.posts | where_exp: 'p', 'p.home != false' | slice: 0, 3 %}
+      {% if home_posts.size > 0 %}
+      <section class="home-notes">
+        <h2>{{ h.notes_title }}</h2>
+        <ul class="home-notes-list">
+          {% for post in home_posts %}
+          <li><a href="{{ post.url }}" lang="{{ post.lang | default: 'en' }}">{{ post.title }}</a> <span class="notes-meta">{{ post.date | date: t.notes.date_format }} &middot; {{ post.lang | default: 'en' | upcase }}</span></li>
+          {% endfor %}
+        </ul>
+        <p class="home-cta"><a href="{% if lang == 'pt' %}/pt/notas/{% else %}/notes/{% endif %}">{{ h.notes_all }} &rarr;</a></p>
       </section>
+      {% endif %}
+      {% endif %}
 
       <footer class="home-footer">
         {% include icon-links.html %}
