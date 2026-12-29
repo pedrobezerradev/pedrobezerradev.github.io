@@ -177,7 +177,7 @@
 }
 
 .home-work,
-.home-magic {
+.home-notes {
   max-width: 34rem;
   margin: 2rem auto 0;
 
@@ -190,7 +190,8 @@
   hyphens: none;
 }
 
-.home-work .home-cta {
+.home-work .home-cta,
+.home-notes .home-cta {
   margin: 1.25rem 0 0;
   text-align: right;
 
@@ -204,16 +205,40 @@
   }
 }
 
-.home-magic {
-  margin-top: 3rem;
-  text-align: center;
+.home-notes {
+  margin-top: 2.5rem;
 
   h2 {
-    margin: 0 0 .5rem;
-    font-size: 1.375rem;
-    font-style: italic;
+    @include sans;
+    margin: 0 0 .9rem;
+    font-size: .8rem;
     font-weight: 400;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--muted);
   }
+
+  .home-cta { margin-top: .75rem; }
+}
+
+.home-notes-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li { margin: 0 0 .85rem; }
+
+  a {
+    @include serif;
+    display: block;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  a:hover { text-decoration: underline; }
+
+  .notes-meta { display: block; margin-top: .1rem; }
 }
 
 .home-footer {
