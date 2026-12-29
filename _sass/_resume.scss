@@ -235,6 +235,86 @@
   .footer-line { margin-bottom: 3rem; }
 }
 
+// Notes (blog)
+
+.notes-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.notes-item {
+  margin: 0 0 1.25rem;
+}
+
+.notes-title {
+  @include serif;
+  display: block;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.notes-meta {
+  @include sans;
+  margin: .2rem 0 0;
+  font-size: .8rem;
+  color: var(--muted);
+}
+
+.notes-rss {
+  @include sans;
+  margin: 2rem 0 0;
+  font-size: .8rem;
+  text-align: right;
+
+  a { color: var(--muted); }
+}
+
+.post-title {
+  @include serif;
+  margin: .5rem 0 .25rem;
+  font-size: clamp(1.6rem, 6vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.post-content {
+  @include serif;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+
+  p, ul, ol, blockquote, pre { margin: 0 0 1.1rem; }
+  h2 { margin: 2rem 0 .75rem; font-size: 1.35rem; }
+  h3 { margin: 1.5rem 0 .5rem; font-size: 1.1rem; }
+  img { max-width: 100%; height: auto; }
+  a { color: var(--text); }
+
+  blockquote {
+    padding-left: 1rem;
+    border-left: 4px solid var(--border);
+    color: var(--muted);
+  }
+
+  code {
+    font-size: .9em;
+    padding: .1em .3em;
+    background: var(--border);
+    border-radius: 3px;
+  }
+
+  pre {
+    padding: .9rem 1rem;
+    overflow-x: auto;
+    background: var(--border);
+    border-radius: 4px;
+    font-size: .85rem;
+    line-height: 1.5;
+
+    code { padding: 0; background: none; }
+  }
+}
+
 // Magic page header
 
 .back-link {

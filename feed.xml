@@ -1,0 +1,21 @@
+---
+layout: null
+---
+{% if site.notes_published %}<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.resume_name | xml_escape }}</title>
+  <link href="{{ site.url }}/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/notes/"/>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <id>{{ site.url }}/notes/</id>
+  <author><name>{{ site.resume_name | xml_escape }}</name></author>
+  {% for post in site.posts limit: 30 %}
+  <entry>
+    <title>{{ post.title | xml_escape }}</title>
+    <link href="{{ site.url }}{{ post.url }}"/>
+    <id>{{ site.url }}{{ post.url }}</id>
+    <updated>{{ post.date | date_to_xmlschema }}</updated>
+    <summary>{{ post.excerpt | strip_html | strip | xml_escape }}</summary>
+  </entry>
+  {% endfor %}
+</feed>{% endif %}
