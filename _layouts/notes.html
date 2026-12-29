@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+{% assign lang = page.lang | default: 'en' %}
+{% assign t = site.data.i18n[lang] %}
+{% assign n = t.notes %}
+<html lang="{{ lang }}">
+
+  {% include head.html %}
+
+  <body class="theme-{% if site.resume_theme %}{{ site.resume_theme }}{% endif %}">
+
+    <div class="wrapper">
+
+      {% include toolbar.html %}
+
+      <header class="page-header">
+        <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/{% else %}/{% endif %}">&larr; {{ n.back }}</a>
+        <h1 class="header-name section-name">{{ n.heading }}</h1>
+        <div class="executive-summary">
+          {{ n.intro }}
+        </div>
+      </header>
+
+      <section class="content-section notes-list">
+        {% if site.posts.size > 0 %}
+        <ul class="notes-items">
+          {% for post in site.posts %}
+          <li class="notes-item">
+            <a class="notes-title" href="{{ post.url }}" lang="{{ post.lang | default: 'en' }}">{{ post.title }}</a>
+            <span class="notes-meta">{{ post.date | date: n.date_format }} &middot; {{ post.lang | default: 'en' | upcase }}{% if post.tags.size > 0 %} &middot; {{ post.tags | join: ', ' }}{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <p class="resume-item-copy">{{ n.empty }}</p>
+        {% endif %}
+        {% if site.notes_published %}<p class="notes-rss"><a href="/feed.xml">{{ n.rss }}</a></p>{% endif %}
+      </section>
+
+      <footer class="page-footer">
+        <p class="footer-line">{{ t.footer }}</p>
+      </footer>
+
+    </div>
+
+  </body>
+
+</html>

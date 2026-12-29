@@ -4,6 +4,8 @@
 {% assign page_title = t.title %}{% assign page_description = t.description %}
 {% if page.layout == 'resume' %}{% assign page_title = t.resume_title %}{% endif %}
 {% if page.layout == 'magic' %}{% assign page_title = t.magic.title %}{% assign page_description = t.magic.description %}{% endif %}
+{% if page.layout == 'notes' %}{% assign page_title = t.notes.title %}{% assign page_description = t.notes.description %}{% endif %}
+{% if page.layout == 'post' %}{% assign page_title = page.title | append: ' — ' | append: site.resume_name %}{% if page.description %}{% assign page_description = page.description %}{% endif %}{% endif %}
 {% assign url_en = page.url_en | default: '/' %}{% assign url_pt = page.url_pt | default: '/pt/' %}
 <head>
   <meta charset="utf-8">
@@ -33,9 +35,10 @@
 
   <meta name="description" content="{{ page_description }}">
   {% if page.layout == 'magic' and site.magic_published != true %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% if page.layout == 'notes' or page.layout == 'post' %}{% if site.notes_published != true %}<meta name="robots" content="noindex, nofollow">{% endif %}{% endif %}
 
   <!-- Open Graph / Twitter card: link preview when the site is shared -->
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="{{ site.resume_name }}">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page_description }}">
@@ -50,6 +53,7 @@
   <link rel="alternate" hreflang="en" href="{{ site.url }}{{ url_en }}">
   <link rel="alternate" hreflang="pt" href="{{ site.url }}{{ url_pt }}">
   <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ url_en }}">
+  {% if site.notes_published %}<link rel="alternate" type="application/atom+xml" title="{{ site.resume_name }}" href="/feed.xml">{% endif %}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
