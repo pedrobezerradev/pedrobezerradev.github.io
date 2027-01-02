@@ -1,5 +1,5 @@
 ---
-title: "Das cartas guardadas ao Nacional"
+title: "Meu 2026 com Stasis: de lobo solitário à mesa da loja"
 lang: pt
 tags: [magic]
 home: false
@@ -18,4 +18,4 @@ Desde então, levei o Stasis para todos os mensais da cidade, em busca de consis
 
 Não tenho o detalhe de cada partida de 2026, porque não anotei. A partir de agora, pretendo anotar. Em janeiro, volto a testar a lista antiga e vou refinando aos poucos, para entender cada vez melhor o arquétipo. [Esta é a lista que vou testar](https://moxfield.com/decks/4tXfqN2CDkefX6mUE6gX_Q).
 
-O destino é o Nacional, em setembro de 2027. Quero chegar lá como um jogador mais consistente e representar bem a minha cidade, ao lado dos colegas que conheci neste caminho. As cartas passaram anos guardadas. Agora quero ver até onde elas me levam, e este espaço é onde vou registrar a caminhada.
+O objetivo é jogar o Nacional, em setembro de 2027. Imprevistos acontecem, mas quero chegar lá como um jogador mais consistente e representar bem a minha cidade, ao lado dos colegas que conheci neste caminho. As cartas passaram anos guardadas. Agora quero ver até onde elas me levam, e este espaço é onde vou registrar a caminhada.
