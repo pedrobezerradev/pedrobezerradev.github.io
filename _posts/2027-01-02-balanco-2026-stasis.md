@@ -34,4 +34,4 @@ Em janeiro, retomo os testes com a lista antiga e vou refinando. A meta √© afin√
 
 ## A lista de janeiro
 
-[lista que vou testar a partir de janeiro]
+[Stasis: a lista de janeiro no Moxfield](https://moxfield.com/decks/4tXfqN2CDkefX6mUE6gX_Q)
