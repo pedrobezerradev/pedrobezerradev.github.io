@@ -40,7 +40,7 @@ magic_published:                false
 
 # Lab (blog; "notes" in the code): /lab/ and /pt/lab/ plus every post in _posts/. Hidden until published:
 # no toolbar link, "noindex" and no feed. Set to true to publish it.
-notes_published:                false
+notes_published:                true
 
 # Decide which sections to use
 # comment out to hide

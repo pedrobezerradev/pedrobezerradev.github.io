@@ -8,7 +8,7 @@ description: "Quem eu sou, como conheci o Pre-modern e o que quero até o Nacion
 
 Hoje é 1º de janeiro de 2027, e este é o primeiro texto que escrevo sobre Magic. Logicamente você não sabe quem eu sou, então vale começar por aí. Meu nome é Pedro, sou do Rio de Janeiro e jogo Pre-modern, um formato criado pela comunidade que reúne cartas da 4ª Edição até Scourge, de uma época do jogo que muita gente lembra com carinho. Antes de falar sobre o que quero para este ano, quero contar como cheguei até aqui.
 
-Conheci o formato em 2020, durante a pandemia. Naquela quadra da história de muita incerteza e temor: eu temia pela minha saúde e pela da minha família, o espectro do desemprego rondava nossas vidas e cada dia de trabalho parecia o último.
+Conheci o formato em 2020, durante a pandemia. Naquela quadra da história, de muita incerteza e temor, eu temia pela minha saúde e pela da minha família, o espectro do desemprego rondava nossas vidas e cada dia de trabalho parecia o último.
 
 Eu precisava me agarrar a alguma coisa de tempos mais simples, tempos em que eu era muito feliz. Foi aí que, entre uma live anunciando o fim do mundo e um carrinho cheio de fitas de SNES num marketplace qualquer, apareceu o Pre-modern, e passou um filme na minha cabeça. Aquelas cartas me levaram de volta ao início dos anos 2000. Lembrei do Pedro de 13 anos pegando o 969 para ir até a Gibiteria, uma loja das antigas, bem famosa aqui no Rio. Ali estava a resposta, o meu oásis de nostalgia em meio ao caos.
 
