@@ -24,10 +24,14 @@
         {% if site.posts.size > 0 %}
         <ul class="notes-items">
           {% for post in site.posts %}
+          {% comment %}A translated post shows only in the list of its own language.{% endcomment %}
+          {% assign post_lang = post.lang | default: 'en' %}
+          {% if post.translated != true or post_lang == lang %}
           <li class="notes-item">
             <a class="notes-title" href="{{ post.url }}" lang="{{ post.lang | default: 'en' }}">{{ post.title }}</a>
             <span class="notes-meta">{{ post.date | date: n.date_format }} &middot; {{ post.lang | default: 'en' | upcase }}{% if post.tags.size > 0 %} &middot; {{ post.tags | join: ', ' }}{% endif %}</span>
           </li>
+          {% endif %}
           {% endfor %}
         </ul>
         {% else %}
