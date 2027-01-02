@@ -1,5 +1,5 @@
 ---
-title: "Meu 2026 com Stasis: de lobo solitário à mesa da loja"
+title: "Meu 2026 no Pre-modern: de lobo solitário à mesa da loja"
 lang: pt
 tags: [magic]
 home: false
