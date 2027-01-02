@@ -6,15 +6,15 @@ url: "https://pedrobezerra.dev"
 
 # Build settings
 markdown: kramdown
-permalink: /notes/:title/
+permalink: /lab/:title/
 defaults:
   - scope:
       path: ""
       type: posts
     values:
       layout: post
-      url_en: /notes/
-      url_pt: /pt/notas/
+      url_en: /lab/
+      url_pt: /pt/lab/
 sass:
   sass_dir: _sass
   style: compressed
@@ -38,8 +38,8 @@ display_header_contact_info:    "false"
 # resume and "noindex". Set to true to link it from the toolbar and let Google index it.
 magic_published:                false
 
-# Notes (blog): /notes/ and /pt/notas/ plus every post in _posts/. Hidden until published:
-# no toolbar link, "noindex" and no feed. Set to true after the first 2 or 3 posts.
+# Lab (blog; "notes" in the code): /lab/ and /pt/lab/ plus every post in _posts/. Hidden until published:
+# no toolbar link, "noindex" and no feed. Set to true to publish it.
 notes_published:                false
 
 # Decide which sections to use

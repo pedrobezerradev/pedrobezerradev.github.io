@@ -42,7 +42,7 @@
           <li><a href="{{ post.url }}" lang="{{ post.lang | default: 'en' }}">{{ post.title }}</a> <span class="notes-meta">{{ post.date | date: t.notes.date_format }} &middot; {{ post.lang | default: 'en' | upcase }}</span></li>
           {% endfor %}
         </ul>
-        <p class="home-cta"><a href="{% if lang == 'pt' %}/pt/notas/{% else %}/notes/{% endif %}">{{ h.notes_all }} &rarr;</a></p>
+        <p class="home-cta"><a href="{% if lang == 'pt' %}/pt/lab/{% else %}/lab/{% endif %}">{{ h.notes_all }} &rarr;</a></p>
       </section>
       {% endif %}
       {% endif %}

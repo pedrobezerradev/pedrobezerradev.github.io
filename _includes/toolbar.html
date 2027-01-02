@@ -3,7 +3,7 @@
 {% assign url_en = page.url_en | default: '/' %}{% assign url_pt = page.url_pt | default: '/pt/' %}
 <nav class="toolbar no-print" aria-label="{{ t.nav_label }}">
   {% if site.magic_published and page.layout != 'magic' %}<a class="toolbar-link" href="{% if lang == 'pt' %}/pt/magic/{% else %}/magic/{% endif %}">{{ t.magic.nav }}</a>{% endif %}
-  {% if site.notes_published and page.layout != 'notes' and page.layout != 'post' %}<a class="toolbar-link" href="{% if lang == 'pt' %}/pt/notas/{% else %}/notes/{% endif %}">{{ t.notes.nav }}</a>{% endif %}
+  {% if site.notes_published and page.layout != 'notes' and page.layout != 'post' %}<a class="toolbar-link" href="{% if lang == 'pt' %}/pt/lab/{% else %}/lab/{% endif %}">{{ t.notes.nav }}</a>{% endif %}
   <ul class="lang-switch">
     <li><a href="{{ url_en }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="true"{% endif %}>EN</a></li>
     <li><a href="{{ url_pt }}" lang="pt" hreflang="pt"{% if lang == 'pt' %} aria-current="true"{% endif %}>PT</a></li>

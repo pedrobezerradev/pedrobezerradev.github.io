@@ -14,7 +14,7 @@
 
       <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
         <header class="page-header">
-          <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/notas/{% else %}/notes/{% endif %}">&larr; {{ n.back_notes }}</a>
+          <a class="back-link no-print" href="{% if lang == 'pt' %}/pt/lab/{% else %}/lab/{% endif %}">&larr; {{ n.back_notes }}</a>
           <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
           <p class="notes-meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: n.date_format }}</time>{% if page.tags.size > 0 %} &middot; {{ page.tags | join: ', ' }}{% endif %}</p>
         </header>

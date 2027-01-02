@@ -1,7 +1,8 @@
 ---
 title: "Example note: my home lab on a Raspberry Pi"
 lang: en            # en or pt: each note stays in the language it was written in
-tags: [lab]         # suggested tags: finance-tech, lab
+tags: [hardware]    # suggested tags: magic, homebrew, hardware, finance-tech
+home: false         # keeps the post off the home page (the résumé card)
 description: "One-line summary used in link previews."
 ---
 
@@ -21,4 +22,4 @@ echo "code blocks scroll sideways instead of widening the page"
 One or two takeaways. Short notes are fine.
 
 <!-- To publish: move this file to _posts/ and rename it YYYY-MM-DD-slug.md.
-     The URL becomes /notes/<slug-from-title>/. Remember notes_published in _config.yml. -->
+     The URL becomes /lab/<slug-from-title>/. Remember notes_published in _config.yml. -->
