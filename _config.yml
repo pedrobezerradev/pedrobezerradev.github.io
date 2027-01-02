@@ -5,6 +5,8 @@ description: "Senior Backend Engineer with 10+ years of experience in Java, Kotl
 url: "https://pedrobezerra.dev"
 
 # Build settings
+plugins:
+  - jekyll-redirect-from
 markdown: kramdown
 permalink: /lab/:title/
 defaults:

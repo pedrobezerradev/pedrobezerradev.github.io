@@ -3,6 +3,7 @@ title: "Meu 2026 no Pre-modern: de lobo solitário à mesa da loja"
 lang: pt
 tags: [magic]
 home: false
+redirect_from: /lab/balanco-2026-stasis/
 description: "Quem eu sou, como conheci o Pre-modern e o que quero até o Nacional de 2027."
 ---
 
